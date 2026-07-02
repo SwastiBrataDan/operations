@@ -12,7 +12,7 @@ def multiply(a, b):
 
 def divide(a, b):
     if b == 0:
-        return "Error! Division by zero."
+        return "Error is created. Division by zero."
     return a / b
 
 
@@ -36,10 +36,10 @@ while True:
     print(" Power")
     print(" Exit")
 
-    choice = input("Enter your choice (1-7): ")
+    choice = input("Enter your choice upto 7: ")
 
     if choice == "7":
-        print("Thank you for using the calculator!")
+        print("Thank you for using the calculator ")
         break
 
 
@@ -50,6 +50,7 @@ while True:
 
         if choice == "1":
             print("Result:", add(num1, num2))
+
         elif choice == "2":
             print("Result:", subtract(num1, num2))
         elif choice == "3":
@@ -60,5 +61,7 @@ while True:
             print("Result:", modulus(num1, num2))
         elif choice == "6":
             print("Result:", power(num1, num2))
+
+
     else:
-        print("Invalid choice! Please enter a number between 1 and 7.")
+        print("Invalid choice! Please enter a number between 1 and 7 ")
