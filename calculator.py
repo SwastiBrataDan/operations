@@ -51,6 +51,7 @@ while True:
         if choice == "1":
             print("Result:", add(num1, num2))
 
+
         elif choice == "2":
             print("Result:", subtract(num1, num2))
         elif choice == "3":
@@ -61,6 +62,7 @@ while True:
             print("Result:", modulus(num1, num2))
         elif choice == "6":
             print("Result:", power(num1, num2))
+
 
 
     else:
